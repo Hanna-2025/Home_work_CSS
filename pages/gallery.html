@@ -1,21 +1,48 @@
 <!DOCTYPE html>
-<html>
+<html lang="uk">
 <head>
-    <meta charset="UTF-8">
-    <title>Document</title>
-    <link href="../forma/style.css" type="text/css" rel="stylesheet">
+  <meta charset="UTF-8">
+  <title>Галерея</title>
+  <link rel="stylesheet" href="../forma/style.css">
 </head>
+
 <body>
-      <nav>
-                <a href="../index.html">Home</a>  
-                <a href="Contact.html">Contact</a>
-                <a href="gallery.html">Gallery</a>
-        </nav>
-   <h1>Odesa</h1>
-   <img src="../photo/opra.png" alt="Opera">
-   <h2>Wroclaw</h2>
-   <img src="../photo/wroclaw-market-square-poland_l.jpeg" alt="wroclaw-market-square-poland_l">
-   <h3>Imagine Dragons</h3>
-   <img src="../photo/Imagine_Dragons.png" alt="Imagine Dragons">
+  <header>
+    <nav class="navbar">
+      <a href="../index.html">Головна</a>  
+      <a href="Contact.html">Контакти</a>
+      <a href="gallery.html" class="active">Галерея</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="container">
+      <h1>Моя галерея 🌍</h1>
+      <p style="text-align:center; color:#003366;">
+        Тут зібрані кілька моментів, які мені найбільше запам’ятались 💙💛
+      </p>
+
+      <div class="gallery-container">
+        <div class="gallery-item">
+          <img src="../photo/opra.png" alt="Одеський театр опери та балету">
+          <h2>Одеса</h2>
+        </div>
+
+        <div class="gallery-item">
+          <img src="../photo/wroclaw-market-square-poland_l.jpeg" alt="Площа Ринок, Вроцлав">
+          <h2>Вроцлав</h2>
+        </div>
+
+        <div class="gallery-item">
+          <img src="../photo/Imagine_Dragons.png" alt="Imagine Dragons концерт">
+          <h2>Imagine Dragons</h2>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 Ганна — Фото з особистого архіву 🇺🇦</p>
+  </footer>
 </body>
 </html>
